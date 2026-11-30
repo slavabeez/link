@@ -1,1 +1,1 @@
-https://tales-boulevard-enhancements-tri.trycloudflare.com
+https://typically-manager-sparc-phpbb.trycloudflare.com
