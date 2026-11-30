@@ -1,1 +1,1 @@
-https://typically-manager-sparc-phpbb.trycloudflare.com
+https://russia-reproduced-warrant-pioneer.trycloudflare.com
