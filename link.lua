@@ -1,1 +1,1 @@
-https://highlight-hollow-rip-determining.trycloudflare.com
+https://fantastic-represented-und-gasoline.trycloudflare.com
