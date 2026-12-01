@@ -1,1 +1,1 @@
-https://meal-hopefully-elected-standards.trycloudflare.com
+https://chance-authorized-antique-independence.trycloudflare.com
