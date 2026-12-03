@@ -1,1 +1,1 @@
-https://latin-sapphire-obituaries-advise.trycloudflare.com
+https://preference-mathematical-adapter-departure.trycloudflare.com
