@@ -1,1 +1,1 @@
-https://census-americans-welfare-array.trycloudflare.com
+https://api.trycloudflare.com
