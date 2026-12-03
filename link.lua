@@ -1,1 +1,1 @@
-https://shape-anderson-penguin-need.trycloudflare.com
+https://empire-chambers-experiment-specs.trycloudflare.com
