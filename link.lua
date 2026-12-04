@@ -1,1 +1,1 @@
-https://century-get-push-successful.trycloudflare.com
+https://beaches-acne-oasis-dos.trycloudflare.com
