@@ -1,1 +1,1 @@
-https://beaches-acne-oasis-dos.trycloudflare.com
+https://division-laboratory-yard-straight.trycloudflare.com
