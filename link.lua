@@ -1,1 +1,1 @@
-https://priority-categories-usb-aggregate.trycloudflare.com
+https://century-get-push-successful.trycloudflare.com
