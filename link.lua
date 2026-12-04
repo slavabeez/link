@@ -1,1 +1,1 @@
-https://division-laboratory-yard-straight.trycloudflare.com
+https://api.trycloudflare.com
