@@ -1,1 +1,1 @@
-https://excitement-thin-textbook-rapids.trycloudflare.com
+https://api.trycloudflare.com
