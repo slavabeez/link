@@ -1,1 +1,1 @@
-https://beatles-pointer-preston-transparent.trycloudflare.com
+https://bra-idle-latin-ratios.trycloudflare.com
