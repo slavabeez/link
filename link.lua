@@ -1,1 +1,1 @@
-https://items-variance-thu-enhance.trycloudflare.com
+https://duration-judge-premium-imposed.trycloudflare.com
