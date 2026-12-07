@@ -1,1 +1,1 @@
-https://bow-compiler-october-residential.trycloudflare.com
+https://yet-sixth-types-agreements.trycloudflare.com
