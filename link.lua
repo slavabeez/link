@@ -1,1 +1,1 @@
-https://rebel-pressed-retrieved-blond.trycloudflare.com
+https://bow-compiler-october-residential.trycloudflare.com
