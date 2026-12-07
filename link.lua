@@ -1,1 +1,1 @@
-https://duration-judge-premium-imposed.trycloudflare.com
+https://penny-carried-sharing-book.trycloudflare.com
