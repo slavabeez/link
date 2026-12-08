@@ -1,1 +1,1 @@
-https://namespace-wolf-diversity-proprietary.trycloudflare.com
+https://exceptions-sacred-discs-jackie.trycloudflare.com
