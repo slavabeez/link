@@ -1,1 +1,1 @@
-https://api.trycloudflare.com
+https://namespace-wolf-diversity-proprietary.trycloudflare.com
