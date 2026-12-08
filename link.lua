@@ -1,1 +1,1 @@
-https://favour-offerings-concert-maximize.trycloudflare.com
+https://api.trycloudflare.com
