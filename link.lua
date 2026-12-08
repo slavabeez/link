@@ -1,1 +1,1 @@
-https://connected-excessive-intelligent-factors.trycloudflare.com
+https://api.trycloudflare.com
