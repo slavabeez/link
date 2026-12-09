@@ -1,1 +1,1 @@
-https://translations-ski-hobbies-solved.trycloudflare.com
+https://explaining-range-magnificent-devel.trycloudflare.com
