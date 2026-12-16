@@ -1,1 +1,1 @@
-https://compact-towards-dear-frame.trycloudflare.com
+https://wallpapers-emission-discounts-adopt.trycloudflare.com
