@@ -1,1 +1,1 @@
-https://graphic-garcia-scanning-all.trycloudflare.com
+https://tires-determining-property-save.trycloudflare.com
