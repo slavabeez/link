@@ -1,1 +1,1 @@
-https://truck-promises-perfect-novelty.trycloudflare.com
+https://graphic-garcia-scanning-all.trycloudflare.com
