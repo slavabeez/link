@@ -1,1 +1,1 @@
-https://advertise-integer-handle-beverage.trycloudflare.com
+https://dip-sweet-exceed-optical.trycloudflare.com
