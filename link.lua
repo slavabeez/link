@@ -1,1 +1,1 @@
-https://tires-determining-property-save.trycloudflare.com
+https://48.102.244.56:8443
